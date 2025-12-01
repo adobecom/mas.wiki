@@ -14,8 +14,8 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 
 | Flag Name | Description | Default Value | Valid Values |
 |-----------|-------------|---------------|--------------|
-| `mas-ff-defaults` | Enables good defaults for each locale and segment so that authors don't have to set them manually. This includes automatic tax display settings based on country and customer segment. | `off` | `on`, `off` |
-| `mas-ff-3in1` | Controls the 3-in-1 modal checkout experience. When enabled, TWP (Try With Purchase), D2P (Direct to Purchase), and CRM modals will use the unified 3-in-1 checkout flow. | `on` | `on`, `off` |
+| `mas-ff-defaults` | Enables good defaults for each locale and segment so that authors don't have to set them manually. This includes automatic tax display settings based on country and customer segment. | `off` | `on`, `off`, `true`, `false` |
+| `mas-ff-3in1` | Controls the 3-in-1 modal checkout experience. When enabled, TWP (Trial With Purchase), D2P (Direct to Purchase), and CRM (Content Rich Modals) modals will use the unified 3-in-1 checkout flow. | `on` | `on`, `off` |
 | `mas-ff-annual-price` | Enables the display of annual pricing alongside monthly prices. When enabled and `annual` parameter is not set to `false`, prices will show the calculated annual cost. | `off` | `on`, `off`, `true`, `false` |
 | `mas-ff-copy-cta` | Adds a copy-to-clipboard button next to checkout CTAs. Useful for authors who need to copy CTA links for use in other contexts. | `off` | `on`, `off` |
 | `mas-ff-mas-deps` | Controls whether MAS components are loaded from an external URL (when masLibs is present) or from local dependencies. When enabled, components load from external sources. | `off` | `on`, `off`, `true`, `false` |
@@ -28,18 +28,75 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 **Purpose:** Eliminates the need for authors to manually configure tax display and pricing settings for each locale. This flag automatically applies region-appropriate defaults based on country, language, and customer segment.
 
 **What it controls:**
-- **Tax display settings:** Automatically shows or hides tax labels based on country regulations. For example, tax is displayed by default in countries like GB, AU, FR, DE, JP, and 40+ other locales.
-- **Tax inclusive/exclusive formatting:** Determines whether prices show "incl. tax" or "excl. tax" based on the customer segment:
-  - Individual and Student segments typically see tax-inclusive prices
-  - Business and University segments typically see tax-exclusive prices
-- **Segment-specific pricing:** Applies different tax display rules for different customer segments (INDIVIDUAL_COM, TEAM_COM, INDIVIDUAL_EDU, TEAM_EDU)
+- **Unit label display:** Automatically adds unit labels (e.g., "per license") for team offers across all countries.
+- **Tax label display:** Automatically shows or hides tax labels ("incl. tax" or "excl. tax") based on country regulations.
 
-**Supported countries with automatic tax display:**
-- Europe: GB, FR, DE, AT, BE, BG, CH, CZ, DK, EE, ES, FI, GR, HU, IE, IT, LU, NL, NO, PL, PT, RO, SE, SI, SK, TR, UA
-- Asia-Pacific: AU, NZ, JP, IN, ID, MY, TH, SG, KR
-- Middle East/Africa: EG, SA, NG, MU
+**Tax Label Display by Country and Customer Segment:**
+> **Note:** The settings in the table apply only to Milo.
+
+| Country/Locale | INDIVIDUAL_COM | TEAM_COM | INDIVIDUAL_EDU | TEAM_EDU |
+|----------------|----------------|----------|----------------|----------|
+| **Europe** |
+| AT_de (Austria) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ excl. tax |
+| BE_en, BE_fr, BE_nl (Belgium) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| BG_bg (Bulgaria) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| CH_de, CH_fr, CH_it (Switzerland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| CZ_cs (Czech Republic) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| DE_de (Germany) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| DK_da (Denmark) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| EE_et (Estonia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| ES_es (Spain) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| FI_fi (Finland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| FR_fr (France) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| GB_en (United Kingdom) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| GR_el, GR_en (Greece) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| HU_hu (Hungary) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| IE_en (Ireland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| IT_it (Italy) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| LT_lt (Lithuania) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | – |
+| LU_de, LU_en, LU_fr (Luxembourg) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| LV_lv (Latvia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | – |
+| NL_nl (Netherlands) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| NO_nb (Norway) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| PL_pl (Poland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| PT_pt (Portugal) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| RO_ro (Romania) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| SE_sv (Sweden) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| SI_sl (Slovenia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| SK_sk (Slovakia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| TR_tr (Turkey) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| UA_uk (Ukraine) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| **Asia-Pacific** |
+| AU_en (Australia) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
+| ID_en, ID_in (Indonesia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| IN_en, IN_hi (India) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| JP_ja (Japan) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
+| KR_ko (South Korea) | ✓ incl. tax | ✓ excl. tax | – | ✓ excl. tax |
+| MY_en, MY_ms (Malaysia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| NZ_en (New Zealand) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
+| SG_en (Singapore) | ✓ incl. tax | – | ✓ incl. tax | ✓ excl. tax |
+| TH_en, TH_th (Thailand) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
+| **Middle East & Africa** |
+| EG_ar, EG_en (Egypt) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| MU_en (Mauritius) | ✓ incl. tax | ✓ incl. tax | – | – |
+| NG_en (Nigeria) | ✓ incl. tax | ✓ incl. tax | – | – |
+| SA_ar (Saudi Arabia) | ✓ incl. tax | – | – | – |
+| SA_en (Saudi Arabia) | ✓ incl. tax | – | ✓ incl. tax | – |
+| **Latin America** |
+| CO_es (Colombia) | – | ✓ excl. tax | – | – |
+
+For the rest of the countries tax label is not displayed by default.
+
+**Legend:**
+- ✓ incl. tax = Tax label is displayed showing tax-inclusive pricing
+- ✓ excl. tax = Tax label is displayed showing tax-exclusive pricing
+- – = No tax label is displayed
+
+**Important:** Any card created in M@S Studio automatically has the `mas-ff-defaults` flag enabled, regardless of whether a meta tag is present on the page.
 
 **Usage:**
+
+Add the feature flag in the page metadata:
 
 ```html
 <meta name="mas-ff-defaults" content="on">
@@ -58,9 +115,9 @@ Or on the commerce service element:
 **Purpose:** Controls the unified 3-in-1 modal checkout experience that streamlines the purchase flow by combining multiple checkout steps into a single modal interface.
 
 **What it controls:**
-- **TWP (Try With Purchase):** Modal for trial-to-paid conversion flows
-- **D2P (Direct to Purchase):** Modal for direct purchase without trial
-- **CRM (Creative):** Modal specifically designed for Creative Cloud products
+- **TWP (Trial With Purchase)**
+- **D2P (Direct to Purchase)**
+- **CRM (Content Rich Modals)**
 
 **Behavior:**
 - When enabled (default): Checkout links with modal types `twp`, `d2p`, or `crm` open in the unified 3-in-1 modal interface
@@ -111,9 +168,8 @@ When enabled, individual price elements can opt out using the `annual=false` par
   ```html
   <a href="https://commerce.adobe.com/..." title="Special Link">CTA {{Buy now}}</a>
   ```
-- **Wrapper styling:** Creates a flex container with 14px gap between the copy button and CTA
 
-**When to use:** Enable this flag during content authoring and review phases. This is primarily a development/authoring tool and should typically be disabled in production.
+**When to use:** Enable this flag during content authoring and review phases. This is primarily a development/authoring tool and is disabled in production.
 
 **Usage:**
 
@@ -156,7 +212,7 @@ When enabled, individual price elements can opt out using the `annual=false` par
 **Purpose:** Enables automatic geographic locale detection using Akamai EdgeScape geolocation data, ensuring users see prices and checkout flows appropriate for their actual location rather than the URL-inferred locale.
 
 **What it controls:**
-- **Locale resolution:** Uses Akamai's geolocation (stored in `sessionStorage` as `akamai`) to determine the user's country
+- **Locale resolution:** Uses Akamai's geolocation (stored in `sessionStorage` as `akamai`, or provided in the page URL in the query parameter `akamaiLocale`) to determine the user's country
 - **Language-first site handling:** Particularly useful for sites with URL structures like `/ar`, `/africa`, or `/langstore/[lang]` where the URL indicates language but not country
 - **Price localization:** Ensures WCS (Web Commerce Service) calls use the correct country code for accurate pricing
 - **Checkout flow:** Routes users to the appropriate regional checkout experience
