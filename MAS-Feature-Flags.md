@@ -100,11 +100,6 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 
 For the rest of the countries tax label is not displayed by default.
 
-**Legend:**
-- ✓ incl. tax = Tax label is displayed showing tax-inclusive pricing
-- ✓ excl. tax = Tax label is displayed showing tax-exclusive pricing
-- – = No tax label is displayed
-
 **Important:** Any card created in M@S Studio automatically has the `mas-ff-defaults` flag enabled, regardless of whether a meta tag is present on the page.
 
 **Usage:**
