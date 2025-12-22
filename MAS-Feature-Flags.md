@@ -37,53 +37,66 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 | Country/Locale | INDIVIDUAL_COM | TEAM_COM | INDIVIDUAL_EDU | TEAM_EDU |
 |----------------|----------------|----------|----------------|----------|
 | **Europe** |
-| AT_de (Austria) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ excl. tax |
-| BE_en, BE_fr, BE_nl (Belgium) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| BG_bg (Bulgaria) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| CH_de, CH_fr, CH_it (Switzerland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| CZ_cs (Czech Republic) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| DE_de (Germany) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| DK_da (Denmark) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| EE_et (Estonia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| ES_es (Spain) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| FI_fi (Finland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| FR_fr (France) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| GB_en (United Kingdom) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| GR_el, GR_en (Greece) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| HU_hu (Hungary) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| IE_en (Ireland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| IT_it (Italy) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| LT_lt (Lithuania) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | – |
-| LU_de, LU_en, LU_fr (Luxembourg) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| LV_lv (Latvia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | – |
-| NL_nl (Netherlands) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| NO_nb (Norway) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| PL_pl (Poland) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| PT_pt (Portugal) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| RO_ro (Romania) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| SE_sv (Sweden) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| SI_sl (Slovenia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| SK_sk (Slovakia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| TR_tr (Turkey) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| UA_uk (Ukraine) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
+| AT_de (Austria) | inkl. MwSt. | inkl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| BE_en (Belgium) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| BE_fr (Belgium) | TTC | HT | TTC | HT |
+| BE_nl (Belgium) | incl. btw | excl. btw | incl. btw | excl. btw |
+| BG_bg (Bulgaria) | с включен ДДС | без ДДС | с включен ДДС | без ДДС |
+| CH_de (Switzerland) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| CH_fr (Switzerland) | TTC | HT | TTC | HT |
+| CH_it (Switzerland) | incl. IVA | escl. IVA | incl. IVA | escl. IVA |
+| CZ_cs (Czech Republic) | včetně DPH | bez DPH | včetně DPH | bez DPH |
+| DE_de (Germany) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| DK_da (Denmark) | inkl. moms | ekskl. moms | inkl. moms | ekskl. moms |
+| EE_et (Estonia) | käibemaksuga | käibemaksuta | käibemaksuga | käibemaksuta |
+| ES_es (Spain) | IVA incluido | sin IVA | IVA incluido | sin IVA |
+| FI_fi (Finland) | sis. ALV:n | ilman ALV:tä | sis. ALV:n | ilman ALV:tä |
+| FR_fr (France) | TTC | HT | TTC | HT |
+| GB_en (United Kingdom) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| GR_el (Greece) | (συμπερ. ΦΠΑ) | (εξαιρ. ΦΠΑ) | (συμπερ. ΦΠΑ) | (εξαιρ. ΦΠΑ) |
+| GR_en (Greece) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| HU_hu (Hungary) | áfával | áfa nélkül | áfával | áfa nélkül |
+| IE_en (Ireland) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| IT_it (Italy) | incl. IVA | escl. IVA | incl. IVA | escl. IVA |
+| LT_lt (Lithuania) | su PVM | be PVM | su PVM | – |
+| LU_de (Luxembourg) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| LU_en (Luxembourg) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| LU_fr (Luxembourg) | TTC | HT | TTC | HT |
+| LV_lv (Latvia) | ar PVN | bez PVN | ar PVN | – |
+| NL_nl (Netherlands) | incl. btw | excl. btw | incl. btw | excl. btw |
+| NO_nb (Norway) | inkl. mva | ekskl. mva | inkl. mva | ekskl. mva |
+| PL_pl (Poland) | w tym VAT | bez VAT | w tym VAT | bez VAT |
+| PT_pt (Portugal) | IVA incluso | IVA não incluso | IVA incluso | IVA não incluso |
+| RO_ro (Romania) | cu TVA | fără TVA | cu TVA | fără TVA |
+| SE_sv (Sweden) | inkl. moms | exkl. moms | inkl. moms | exkl. moms |
+| SI_sl (Slovenia) | z DDV-jem | brez DDV-ja | z DDV-jem | brez DDV-ja |
+| SK_sk (Slovakia) | vrátane DPH | bez DPH | vrátane DPH | bez DPH |
+| TR_tr (Turkey) | KDV dahil | KDV hariç | KDV dahil | KDV hariç |
+| UA_uk (Ukraine) | з ПДВ | без урахування ПДВ | з ПДВ | без урахування ПДВ |
 | **Asia-Pacific** |
-| AU_en (Australia) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
-| ID_en, ID_in (Indonesia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| IN_en, IN_hi (India) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| JP_ja (Japan) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
-| KR_ko (South Korea) | ✓ incl. tax | ✓ excl. tax | – | ✓ excl. tax |
-| MY_en, MY_ms (Malaysia) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| NZ_en (New Zealand) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
-| SG_en (Singapore) | ✓ incl. tax | – | ✓ incl. tax | ✓ excl. tax |
-| TH_en, TH_th (Thailand) | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax | ✓ incl. tax |
+| AU_en (Australia) | incl. GST | incl. GST | incl. GST | incl. GST |
+| ID_en (Indonesia) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| ID_in (Indonesia) | termasuk PPN | sebelum PPN | termasuk PPN | sebelum PPN |
+| IN_en (India) | incl. GST | excl. GST | incl. GST | excl. GST |
+| IN_hi (India) | GST सहित | GST अतिरिक्त | GST सहित | GST अतिरिक्त |
+| JP_ja (Japan) | 税込 | 税込 | 税込 | 税込 |
+| KR_ko (South Korea) | 부가세 포함 | 부가세 별도 | – | 부가세 별도 |
+| MY_en (Malaysia) | incl. SST | excl. SST | incl. SST | excl. SST |
+| MY_ms (Malaysia) | termasuk SST | SST dikecualikan | termasuk SST | SST dikecualikan |
+| NZ_en (New Zealand) | incl. GST | incl. GST | incl. GST | incl. GST |
+| SG_en (Singapore) | incl. GST | – | incl. GST | excl. GST |
+| TH_en (Thailand) | incl. VAT | incl. VAT | incl. VAT | incl. VAT |
+| TH_th (Thailand) | รวม VAT | รวม VAT | รวม VAT | รวม VAT |
 | **Middle East & Africa** |
-| EG_ar, EG_en (Egypt) | ✓ incl. tax | ✓ excl. tax | ✓ incl. tax | ✓ excl. tax |
-| MU_en (Mauritius) | ✓ incl. tax | ✓ incl. tax | – | – |
-| NG_en (Nigeria) | ✓ incl. tax | ✓ incl. tax | – | – |
-| SA_ar (Saudi Arabia) | ✓ incl. tax | – | – | – |
-| SA_en (Saudi Arabia) | ✓ incl. tax | – | ✓ incl. tax | – |
+| EG_ar (Egypt) | شاملاً الضريبة | باستثناء ضريبة | شاملاً الضريبة | باستثناء ضريبة |
+| EG_en (Egypt) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
+| MU_en (Mauritius) | incl. VAT | incl. VAT | – | – |
+| NG_en (Nigeria) | incl. VAT | incl. VAT | – | – |
+| SA_ar (Saudi Arabia) | شاملاً الضريبة | – | – | – |
+| SA_en (Saudi Arabia) | incl. VAT | – | incl. VAT | – |
+| ZA_en (South Africa) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | **Latin America** |
-| CO_es (Colombia) | – | ✓ excl. tax | – | – |
+| CO_es (Colombia) | – | IVA no incluido | – | – |
 
 For the rest of the countries tax label is not displayed by default.
 
