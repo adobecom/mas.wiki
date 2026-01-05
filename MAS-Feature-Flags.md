@@ -92,7 +92,7 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 | EG_en (Egypt) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | MU_en (Mauritius) | incl. VAT | incl. VAT | – | – |
 | NG_en (Nigeria) | incl. VAT | incl. VAT | – | – |
-| SA_ar (Saudi Arabia) | شاملاً الضريبة | – | – | – |
+| SA_ar (Saudi Arabia) | شاملاً الضريبة | – | شاملاً الضريبة | – |
 | SA_en (Saudi Arabia) | incl. VAT | – | incl. VAT | – |
 | ZA_en (South Africa) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | **Latin America** |
