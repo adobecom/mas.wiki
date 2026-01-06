@@ -10,6 +10,11 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 <meta name="mas-ff-[flag-name]" content="on">
 ```
 
+or
+```html
+<mas-commerce-service data-[flag-name]="on"></mas-commerce-service>
+```
+
 ## Available Feature Flags
 
 | Flag Name | Description | Default Value | Valid Values |
