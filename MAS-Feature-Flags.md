@@ -10,7 +10,7 @@ Feature flags can be set using HTML meta tags in the `<head>` section of your pa
 <meta name="mas-ff-[flag-name]" content="on">
 ```
 
-or
+or on the `mas-commerce-service` element directly as
 ```html
 <mas-commerce-service data-[flag-name]="on"></mas-commerce-service>
 ```
