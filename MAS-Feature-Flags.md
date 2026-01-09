@@ -46,7 +46,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | BE_en (Belgium) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | BE_fr (Belgium) | TTC | HT | TTC | HT |
 | BE_nl (Belgium) | incl. btw | excl. btw | incl. btw | excl. btw |
-| BG_bg (Bulgaria) | с включен ДДС | без ДДС | с включен ДДС | без ДДС |
+| BG_bg (Bulgaria) | вкл. ДДС | без ДДС | вкл. ДДС | без ДДС |
 | CH_de (Switzerland) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
 | CH_fr (Switzerland) | TTC | HT | TTC | HT |
 | CH_it (Switzerland) | incl. IVA | escl. IVA | incl. IVA | escl. IVA |
@@ -62,7 +62,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | GR_en (Greece) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | HU_hu (Hungary) | áfával | áfa nélkül | áfával | áfa nélkül |
 | IE_en (Ireland) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
-| IT_it (Italy) | incl. IVA | escl. IVA | incl. IVA | escl. IVA |
+| IT_it (Italy) | incl. IVA | escl. IVA. | incl. IVA | escl. IVA. |
 | LT_lt (Lithuania) | su PVM | be PVM | su PVM | – |
 | LU_de (Luxembourg) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
 | LU_en (Luxembourg) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
@@ -93,11 +93,11 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | TH_en (Thailand) | incl. VAT | incl. VAT | incl. VAT | incl. VAT |
 | TH_th (Thailand) | รวม VAT | รวม VAT | รวม VAT | รวม VAT |
 | **Middle East & Africa** |
-| EG_ar (Egypt) | شاملاً الضريبة | باستثناء ضريبة | شاملاً الضريبة | باستثناء ضريبة |
+| EG_ar (Egypt) | بالضريبة | باستثناء ضريبة | بالضريبة | باستثناء ضريبة |
 | EG_en (Egypt) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | MU_en (Mauritius) | incl. VAT | incl. VAT | – | – |
 | NG_en (Nigeria) | incl. VAT | incl. VAT | – | – |
-| SA_ar (Saudi Arabia) | شاملاً الضريبة | – | شاملاً الضريبة | – |
+| SA_ar (Saudi Arabia) | بالضريبة | – | بالضريبة | – |
 | SA_en (Saudi Arabia) | incl. VAT | – | incl. VAT | – |
 | ZA_en (South Africa) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | **Latin America** |
