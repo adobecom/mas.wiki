@@ -58,7 +58,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | FI_fi (Finland) | sis. ALV:n | ilman ALV:tä | sis. ALV:n | ilman ALV:tä |
 | FR_fr (France) | TTC | HT | TTC | HT |
 | GB_en (United Kingdom) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
-| GR_el (Greece) | (συμπερ. ΦΠΑ) | (εξαιρ. ΦΠΑ) | (συμπερ. ΦΠΑ) | (εξαιρ. ΦΠΑ) |
+| GR_el (Greece) | συμπερ. ΦΠΑ | εξαιρ. ΦΠΑ | συμπερ. ΦΠΑ | εξαιρ. ΦΠΑ |
 | GR_en (Greece) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | HU_hu (Hungary) | áfával | áfa nélkül | áfával | áfa nélkül |
 | IE_en (Ireland) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
