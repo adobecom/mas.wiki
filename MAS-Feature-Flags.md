@@ -95,7 +95,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | **Middle East & Africa** |
 | EG_ar (Egypt) | بالضريبة | باستثناء ضريبة | بالضريبة | باستثناء ضريبة |
 | EG_en (Egypt) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
-| MU_en (Mauritius) | incl. VAT | incl. VAT | – | – |
+| MU_en (Mauritius) | excl. VAT | excl. VAT | excl. VAT | excl. VAT |
 | NG_en (Nigeria) | incl. VAT | incl. VAT | – | – |
 | SA_ar (Saudi Arabia) | بالضريبة | – | بالضريبة | – |
 | SA_en (Saudi Arabia) | incl. VAT | – | incl. VAT | – |
