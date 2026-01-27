@@ -51,7 +51,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | CH_fr (Switzerland) | TTC | HT | TTC | HT |
 | CH_it (Switzerland) | incl. IVA | escl. IVA. | incl. IVA | escl. IVA. |
 | CZ_cs (Czech Republic) | včetně DPH | bez DPH | včetně DPH | bez DPH |
-| DE_de (Germany) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| DE_de (Germany) | inkl. MwSt | exkl. MwSt | inkl. MwSt | exkl. MwSt |
 | DK_da (Denmark) | inkl. moms | ekskl. moms | inkl. moms | ekskl. moms |
 | EE_et (Estonia) | käibemaksuga | käibemaksuta | käibemaksuga | käibemaksuta |
 | ES_es (Spain) | IVA incluido | sin IVA | IVA incluido | sin IVA |
