@@ -42,12 +42,12 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | Country/Locale | INDIVIDUAL_COM | TEAM_COM | INDIVIDUAL_EDU | TEAM_EDU |
 |----------------|----------------|----------|----------------|----------|
 | **Europe** |
-| AT_de (Austria) | inkl. MwSt. | inkl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| AT_de (Austria) | inkl. MwSt | inkl. MwSt | inkl. MwSt | exkl. MwSt |
 | BE_en (Belgium) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | BE_fr (Belgium) | TTC | HT | TTC | HT |
 | BE_nl (Belgium) | incl. btw | excl. btw | incl. btw | excl. btw |
 | BG_bg (Bulgaria) | вкл. ДДС | без ДДС | вкл. ДДС | без ДДС |
-| CH_de (Switzerland) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| CH_de (Switzerland) | inkl. MwSt | exkl. MwSt | inkl. MwSt | exkl. MwSt |
 | CH_fr (Switzerland) | TTC | HT | TTC | HT |
 | CH_it (Switzerland) | incl. IVA | escl. IVA. | incl. IVA | escl. IVA. |
 | CZ_cs (Czech Republic) | včetně DPH | bez DPH | včetně DPH | bez DPH |
@@ -64,7 +64,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | IE_en (Ireland) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | IT_it (Italy) | incl. IVA | escl. IVA. | incl. IVA | escl. IVA. |
 | LT_lt (Lithuania) | su PVM | be PVM | su PVM | – |
-| LU_de (Luxembourg) | inkl. MwSt. | zzgl. MwSt. | inkl. MwSt. | zzgl. MwSt. |
+| LU_de (Luxembourg) | inkl. MwSt | exkl. MwSt | inkl. MwSt | exkl. MwSt |
 | LU_en (Luxembourg) | incl. VAT | excl. VAT | incl. VAT | excl. VAT |
 | LU_fr (Luxembourg) | TTC | HT | TTC | HT |
 | LV_lv (Latvia) | ar PVN | bez PVN | ar PVN | – |
