@@ -1,8 +1,8 @@
 ## aem.env=qa
-to force QA Odin instance
+to force QA Odin instance, and Studio IO workspace
 
 ## io.studio.env=honstar
-to force specific Studio IO workspace AND aem.env (if exists among qa,stage)
+to force specific Studio IO workspace
 
 ## mas-io-url=https://14257-merchatscale-3ch023.adobeioruntime.net/api/v1/web/MerchAtScale
 to force specific WWW IO workspace
