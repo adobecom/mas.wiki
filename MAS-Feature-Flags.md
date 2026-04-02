@@ -26,7 +26,7 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | `mas-ff-mas-deps` | Controls whether MAS components are loaded from an external URL (when masLibs is present) or from local dependencies. When enabled, components load from external sources. | `off` | `on`, `off`, `true`, `false` |
 | `mas-geo-detection` | Enables geographic locale detection using Akamai geolocation. When enabled, the user's actual geographic location is used to determine locale settings instead of the URL prefix. Use ?akamaiLocale=DE on milo page to see impact. | `off` | `on`, `off`, `true`, `false` |
 | ?mas.preview=on              |show published/unpublished M@S cards content | off/false for published content, on/true for unpublished    | aem.page/www.stage.adobe.com - on (only if there is no mas-io-url present!), rest - off        |
-| ?checkout-link-sandbox=on              | for 3in1 testing: use Sandbox checkout links json file https://www.adobe.com/libs/commerce/checkout-link-sandbox.json | off/on    | off        |
+| ?checkout-link-sandbox=on              | for 3in1 testing: use Sandbox checkout links json file https://www.adobe.com/libs/commerce/checkout-link-sandbox.json | off   | off / on        |
 
 
 ## Detailed Flag Descriptions
