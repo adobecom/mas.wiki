@@ -48,3 +48,4 @@ or on the `mas-commerce-service` element directly as `data-[flag-name]="on"`, e.
 | `mas.disableWcsCache` | Prevents prefilling the browser WCS cache from fragment responses. |
 | `aup-select` | Enables AUP SDK checkout routing. |
 | `mas.cache` | Clears preview pipeline caches when set to `off` as the fragment client loads. |
+| `marketsSource=acomprod` | Lingo ROL removes support for some countries like /pr or /pt. On stage it leads to issues on old /pt site. with this param you can still preview old setup |
